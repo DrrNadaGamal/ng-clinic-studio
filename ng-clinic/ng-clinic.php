@@ -3,7 +3,7 @@
  * Plugin Name: NG Clinic Studio
  * Description: Synthetic-data clinic workflow demonstration. Not for clinical use.
  * Version: 1.0.0
- * Author: Nada Gamal (direction), AI-assisted implementation
+ * Author: Nada Gamal
  * License: GPL-2.0-or-later
  * Text Domain: ng-clinic
  * Requires PHP: 7.4
