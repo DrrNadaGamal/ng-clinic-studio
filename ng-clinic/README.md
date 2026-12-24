@@ -1,8 +1,7 @@
 # NG Clinic Studio 1.0.0
 
 A custom WordPress clinic-workflow demonstration, built with synthetic data only.
-AI-assisted implementation, under Nada Gamal's direction. This is portfolio work,
-not evidence of a deployed clinic system, and not a claim that Nada wrote all code.
+This is portfolio work, not evidence of a deployed clinic system.
 
 ## Safety boundary
 
